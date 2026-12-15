@@ -1,261 +1,35 @@
-
-<!-- ============================================ -->
-<!-- LAXMAN TARIHALKAR | GITHUB PROFILE README   -->
-<!-- ============================================ -->
-
-<!-- PREMIUM DARK / LIGHT BANNER -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="light.svg">
-    <img src="light.svg" width="100%" alt="Laxman Tarihalkar - Full Stack Developer">
-  </picture>
-</p>
-
-<!-- INTRODUCTION -->
-<h1 align="center">Hi 👋, I'm Laxman Tarihalkar</h1>
-
-<h3 align="center">
-  Full-Stack Developer | MCA Graduate (2026) | India 🇮🇳
-</h3>
-
-<p align="center">
-  Building modern web applications, exploring AI technologies,
-  and solving problems through code.
+  <img src="assets/hero.svg" width="100%" alt="Laxman Tarihalkar. Full-Stack Developer / MCA Graduate 2026 / India.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/LaxmanTarihalkar">
-    <img src="https://komarev.com/ghpvc/?username=LaxmanTarihalkar&label=Profile%20Views&color=20B2AA&style=flat-square" alt="Profile Views">
-  </a>
-  <a href="https://github.com/LaxmanTarihalkar?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-Repositories-20B2AA?style=flat-square&logo=github&logoColor=white" alt="Repositories">
-  </a>
-</p>
-
----
-
-<!-- ABOUT ME -->
-## 👨‍💻 About Me
-
-- 🎓 MCA Graduate (2026) from Jain College of Engineering, Belagavi.
-- 💻 Focused on Full-Stack Web Development.
-- ⚛️ Building applications using React.js, JavaScript, Node.js and Express.js.
-- 🗄️ Working with MongoDB, MySQL and Supabase.
-- 🤖 Exploring Generative AI and AI-powered applications.
-- 🧩 Practicing Data Structures and Algorithms.
-- 🚀 Building practical projects to strengthen my development skills.
-- 🎯 Open to Software Developer and Full-Stack Developer opportunities.
-- 📫 Email: **laxmantarihalkar631@gmail.com**
-
----
-
-<!-- TECH STACK -->
-## 🛠️ Technical Skills
-
-### 💻 Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" alt="Frontend Skills">
-</p>
-
-### ⚙️ Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,java,php" alt="Backend Skills">
-</p>
-
-### 🗄️ Database & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,git,github,vscode" alt="Database and Tools">
-</p>
-
-### 🧠 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp" alt="Programming Languages">
-</p>
-
-<!-- ========================================== -->
-<!-- GITHUB ANALYTICS -->
-<!-- ========================================== -->
-
-<h2>📊 GitHub Analytics</h2>
-
-<!-- ========================================== -->
-<!-- CONTRIBUTION STREAK -->
-<!-- ========================================== -->
-
-<h2 align="center">🔥 Contribution Streak</h2>
-
-<p align="center">
-  <img
-    width="70%"
-    src="https://streak-stats.demolab.com?user=LaxmanTarihalkar&theme=tokyonight&hide_border=true"
-    alt="GitHub Contribution Streak"
-  />
-</p>
-
----
-
-<!-- ========================================== -->
-<!-- CONTRIBUTION ACTIVITY -->
-<!-- ========================================== -->
-
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/LaxmanTarihalkar/LaxmanTarihalkar/output/github-contribution-grid-snake-dark.svg"
-    width="100%"
-    alt="GitHub Contribution Activity Snake"
-  />
+  <img src="assets/about.svg" width="100%" alt="I build modern web applications. Exploring Generative AI and AI-powered apps. Practicing Data Structures and Algorithms. MCA Graduate (2026) from Jain College of Engineering, Belagavi. I focus on full-stack web development with React.js, JavaScript, Node.js and Express.js, and work with MongoDB, MySQL and Supabase. Right now: open to Software Developer and Full-Stack Developer opportunities.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/LaxmanTarihalkar">
-    View Full Contribution History →
-  </a>
-</p>
-
-<!-- FEATURED PROJECTS - TWO COLUMN GRID -->
-<h2 align="center">🚀 Featured Projects</h2>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🚗 RentRide</h3>
-
-<p align="center">
-  A multi-vehicle rental platform for discovering, booking,
-  and managing vehicle rentals with availability tracking,
-  secure payments and interactive maps.
+  <a href="https://github.com/LaxmanTarihalkar"><img src="assets/link-1.svg" width="48%" alt="GitHub LaxmanTarihalkar"></a>
+  <a href="mailto:laxmantarihalkar631@gmail.com"><img src="assets/link-2.svg" width="48%" alt="Email laxmantarihalkar631@gmail.com"></a>
 </p>
 
 <p align="center">
-  <b>Tech Stack</b>
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
 </p>
 
 <p align="center">
-  React.js • Node.js • Express.js • Supabase
+  <a href="https://github.com/LaxmanTarihalkar/RentRide"><img src="assets/project-1.svg" width="49%" alt="RentRide: Multi-vehicle rental platform with availability tracking, payments and maps."></a>
+  <a href="https://github.com/LaxmanTarihalkar/Text-to-Image-Generation"><img src="assets/project-2.svg" width="49%" alt="Text-to-Image-Generation: AI-powered platform that turns text prompts into creative images."></a>
+  <a href="https://github.com/LaxmanTarihalkar/laxman-portfolio"><img src="assets/project-3.svg" width="49%" alt="laxman-portfolio: Personal portfolio showcasing my skills, projects and journey."></a>
+  <a href="https://github.com/LaxmanTarihalkar/dsa-notes-and-solutions"><img src="assets/project-4.svg" width="49%" alt="dsa-notes-and-solutions: DSA notes, concepts, code examples and problem solutions."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/LaxmanTarihalkar/RentRide">
-    <img src="https://img.shields.io/badge/View%20Project-20B2AA?style=for-the-badge&logo=github&logoColor=white" alt="RentRide Repository">
-  </a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🤖 Text-to-Image Generation</h3>
-
-<p align="center">
-  An AI-powered platform that transforms text prompts
-  into creative images using AI models and modern
-  web technologies.
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: html, css, js, react, tailwind, nodejs, express, java, python, mongodb, mysql, supabase">
 </p>
 
 <p align="center">
-  <b>Tech Stack</b>
+  <img src="profile/city-3d.svg" width="100%" alt="LaxmanTarihalkar's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
 </p>
 
 <p align="center">
-  JavaScript • React.js • Node.js • AI APIs
-</p>
-
-<p align="center">
-  <a href="https://github.com/LaxmanTarihalkar/Text-to-Image-Generation">
-    <img src="https://img.shields.io/badge/View%20Project-20B2AA?style=for-the-badge&logo=github&logoColor=white" alt="Text to Image Repository">
-  </a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🌐 Personal Portfolio</h3>
-
-<p align="center">
-  A personal portfolio website showcasing my technical
-  skills, projects, and development journey.
-</p>
-
-<p align="center">
-  <b>Tech Stack</b>
-</p>
-
-<p align="center">
-  React.js • Tailwind CSS • JavaScript
-</p>
-
-<p align="center">
-  <a href="https://github.com/LaxmanTarihalkar/laxman-portfolio">
-    <img src="https://img.shields.io/badge/View%20Project-20B2AA?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Repository">
-  </a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">📚 DSA Notes & Solutions</h3>
-
-<p align="center">
-  A collection of Data Structures and Algorithms notes,
-  concepts, coding examples, and problem solutions.
-</p>
-
-<p align="center">
-  <b>Focus</b>
-</p>
-
-<p align="center">
-  Java • DSA • Problem Solving
-</p>
-
-<p align="center">
-  <a href="https://github.com/LaxmanTarihalkar/dsa-notes-and-solutions">
-    <img src="https://img.shields.io/badge/View%20Project-20B2AA?style=for-the-badge&logo=github&logoColor=white" alt="DSA Repository">
-  </a>
-</p>
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/LaxmanTarihalkar?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories">
-  </a>
-</p>
-
----
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/LaxmanTarihalkar">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="mailto:laxmantarihalkar631@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <!-- Add your actual LinkedIn URL here -->
-</p>
-
----
-
-<!-- FOOTER -->
-<p align="center">
-  <i>"Consistency, curiosity, and code — one project at a time."</i>
-</p>
-
-<p align="center">
-  ⭐ If you find my projects useful, consider giving them a star!
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of LaxmanTarihalkar's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
 </p>

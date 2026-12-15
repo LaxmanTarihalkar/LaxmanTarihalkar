@@ -1,0 +1,26 @@
+{
+  "username": "LaxmanTarihalkar",
+  "name": "Laxman Tarihalkar",
+  "accent": "#d7ff3c",
+  "roles": ["Full-Stack Developer", "MCA Graduate 2026", "India"],
+  "chips": ["@LaxmanTarihalkar", "open to developer roles"],
+  "headlines": [
+    "I build modern web applications.",
+    "Exploring Generative AI and AI-powered apps.",
+    "Practicing Data Structures and Algorithms."
+  ],
+  "about": "MCA Graduate (2026) from Jain College of Engineering, Belagavi. I focus on full-stack web development with React.js, JavaScript, Node.js and Express.js, and work with MongoDB, MySQL and Supabase.",
+  "now": "open to Software Developer and Full-Stack Developer opportunities.",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "LaxmanTarihalkar", "url": "https://github.com/LaxmanTarihalkar"},
+    {"kind": "website", "label": "Email", "handle": "laxmantarihalkar631@gmail.com", "url": "mailto:laxmantarihalkar631@gmail.com"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "RentRide", "description": "Multi-vehicle rental platform with availability tracking, payments and maps.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "Text-to-Image-Generation", "description": "AI-powered platform that turns text prompts into creative images.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "laxman-portfolio", "description": "Personal portfolio showcasing my skills, projects and journey.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "dsa-notes-and-solutions", "description": "DSA notes, concepts, code examples and problem solutions.", "language": "Java", "language_color": "#b07219"}
+  ],
+  "tools": ["html", "css", "js", "react", "tailwind", "nodejs", "express", "java", "python", "mongodb", "mysql", "supabase"]
+}
